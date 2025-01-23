@@ -4,3 +4,4 @@
 ## Classs Journal
 > links to my reflections for each class week below
 *  [Week 1](https://github.com/ChamplainJames/SEC335/wiki/Week-1)
+*  [week 2](https://github.com/ChamplainJames/SEC335/wiki/Week-2)
