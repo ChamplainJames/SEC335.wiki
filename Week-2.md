@@ -1,0 +1,17 @@
+### 2.1 Host Discovery
+* Deliverable 1 
+* *  which was to just be able to open up wireshark to then take a screenshot of what was in the eth0 once and filtered it to find whatever traffic was through the icmp
+* Deliverable 2
+* * Was to write either a bash script or or one liner to ping ip's in the range of 10.0.5.2 - 10.0.5.50  your script should output a list of "up ip addresses" into a file called sweep.txt. And as for the code bash script goes is down below:
+> For ip in $(seq 2 50);
+> do
+>	Ping -c 1 10.0.5.$ip | grep “64 bytes from” | awk ‘{print}’ | tr -d ‘:’
+> done
+
+* Deliverable 3 
+* * We needed to do the same thing but with fping.  Investigate the switches that allow you to provide a range of ip addresses as well as reporting the "up" hosts. And as for the code bash script goes is down below:
+> fping -ga 10.0.5.2 10.0.5.50 2>/dev/null >> sweep.txt
+
+* Deliverable 6
+* *  Write a bash one liner or script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep3.txt similarly to the code written for ping and fping
+> sudo nmap -n -sn 10.0.5.2-50 | awk '/Nmap scan report for/ {print $5}' >> sweep.txt
