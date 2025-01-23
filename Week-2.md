@@ -15,3 +15,6 @@
 * Deliverable 6
 * *  Write a bash one liner or script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep3.txt similarly to the code written for ping and fping
 > sudo nmap -n -sn 10.0.5.2-50 | awk '/Nmap scan report for/ {print $5}' >> sweep.txt
+
+* Issues
+* * Primarily there were a lot of issues when trying to start the bash script which led to my peers look through sources and ultimatey found somethings and used -help to ultimately try to get to what we have the scripts up above.
