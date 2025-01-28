@@ -18,3 +18,15 @@
 
 * Issues
 * * Primarily there were a lot of issues when trying to start the bash script which led to my peers look through sources and ultimatey found somethings and used -help to ultimately try to get to what we have the scripts up above.
+
+### Assignment 2.1 Port Scanning 1
+* >  sudo nmap -p 3389 10.0.17.21 (For port scanning against RDP port) (3389 is RDP tcp port)
+* >  sudo nmap -sV -p 3389 10.0.17.21 (For version detection)
+* >  sudo nmap -A -p 3389 10.0.17.21 (Aggressive Scan)
+* >  sudo nmap -p 1-6000 10.0.17.21 (For port range)
+* >  sudo nmap -sV -O -sC -p 3389 10.0.17.21 (For version detection, script scanning, OS detection)
+* How to enable RDP on Windows
+* Go to the control panel
+* System and Security
+* Allow remote access
+* Turn on remote services
