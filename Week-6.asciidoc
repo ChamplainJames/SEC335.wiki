@@ -1,4 +1,4 @@
-* Shadow Format
+# Shadow Format
 
  $id$salt$hash$
  $id$rounds=xxxx$salt$hash
