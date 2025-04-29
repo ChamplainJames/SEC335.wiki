@@ -1,0 +1,14 @@
+# Shadow Format
+
+ $id$salt$hash$
+ $id$rounds=xxxx$salt$hash
+  = MD5
+  = Blowfish
+ = eksblowfish
+  = SHA-256
+  = SHA-512
+ $y = YesCrypt
+
+
+Tool that is used to recover passwords, in this lab, we combined the etc_passwd.txt and etc_shadow.txt into one single file (which contains the user info and encrypted passwords).
+unshadow etc_passwd.txt etc_shadow.txt > complete.txt
