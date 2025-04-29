@@ -1,0 +1,8 @@
+ $id$salt$hash$
+ $id$rounds=xxxx$salt$hash
+  = MD5
+  = Blowfish
+ = eksblowfish
+  = SHA-256
+  = SHA-512
+ $y = YesCrypt
